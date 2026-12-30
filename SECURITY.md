@@ -6,9 +6,8 @@
 
 Please **do not** disclose security vulnerabilities in public GitHub issues, pull requests, or discussions.
 
-Report vulnerabilities privately using GitHub Private Vulnerability Reporting on the affected repository:
+Use the Security tab of the affected public repository to report a vulnerability privately when that option is available.
 
-- **Boltpin Open Core:** https://github.com/boltpin-security/boltpin/security/advisories/new
 - **Email Fallback:** security@boltpin.tech
 
 ## Response Commitments

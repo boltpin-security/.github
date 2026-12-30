@@ -1,8 +1,8 @@
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/boltpin-lockup-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/boltpin-lockup-light.svg" />
-    <img alt="Boltpin Security" src="assets/boltpin-lockup-light.svg" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boltpin-security/.github/main/profile/assets/boltpin-lockup-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boltpin-security/.github/main/profile/assets/boltpin-lockup-light.svg" />
+    <img alt="Boltpin Labs" src="https://raw.githubusercontent.com/boltpin-security/.github/main/profile/assets/boltpin-lockup-light.svg" height="44" />
   </picture>
 </p>
 
@@ -16,8 +16,8 @@ The Boltpin CLI lets you record an approved tool definition and compare it with 
 
 [Try the browser example](https://labs.boltpin.tech/) · [Visit Boltpin](https://boltpin.tech/)
 
-The source and CLI package are in private preview. The interactive example is public and requires no installation.
+The interactive example runs in your browser without an account or installation. Find public releases in the [Boltpin Labs repositories](https://github.com/orgs/boltpin-security/repositories).
 
 ## Reporting a security concern
 
-Please follow our [private reporting guide](../SECURITY.md). Keep sensitive details out of public issues.
+Please follow our [private reporting guide](https://github.com/boltpin-security/.github/blob/main/SECURITY.md). Keep sensitive details out of public issues.
