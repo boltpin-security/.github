@@ -16,7 +16,13 @@ The Boltpin CLI lets you record an approved tool definition and compare it with 
 
 [Try the browser example](https://labs.boltpin.tech/) · [Visit Boltpin](https://boltpin.tech/)
 
-The interactive example runs in your browser without an account or installation. Find public releases in the [Boltpin Labs repositories](https://github.com/orgs/boltpin-security/repositories).
+The browser example needs no account or installation. To try the CLI locally with Node.js 22 or 24, run the following command.
+
+```sh
+npx --yes boltpin@0.1.0 demo
+```
+
+[Source and setup](https://github.com/boltpin-security/boltpin-cli) · [npm package](https://www.npmjs.com/package/boltpin/v/0.1.0)
 
 ## Reporting a security concern
 
